@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/Placeholder.unity
+    guid: 218bb0f92ecce5c41a80e73cfedc94a2
+  - enabled: 1
+    path: Assets/Scenes/Tutorial.unity
+    guid: 2cda990e2423bbf4892e6590ba056729
+  - enabled: 1
+    path: Assets/Scenes/Floor1.unity
+    guid: 514fa73af2be30849bd8203a2f0ae293
+  - enabled: 1
+    path: Assets/Scenes/Floor2.unity
+    guid: 74a4fe1a94699be4cac7ddcea2afa622
+  - enabled: 1
+    path: Assets/Scenes/Floor3.unity
+    guid: 23a2ac0d4ef555e49b34bc5799df22d5
+  - enabled: 1
+    path: Assets/Scenes/GameOver.unity
+    guid: 36de08b5049506f418ea48a848230898
+  - enabled: 1
+    path: Assets/Scenes/MainMenu.unity
+    guid: 2d1382d702d999a4b947d2f5046085dd
+  - enabled: 1
+    path: Assets/Scenes/Win.unity
+    guid: 63fdd822d916d79448d2725eade95e7f
+  m_configObjects: {}
